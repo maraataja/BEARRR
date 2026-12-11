@@ -19,12 +19,11 @@
 Тестирование: https://vitest.dev/guide/
 Инструменты разработчика с Claude: https://nuxt.com/modules/nuxt-claude-devtools
 Использование Supabase (ORM, миграции, авторизация): https://supabase.com/docs/reference/javascript/introduction
-
-MCP инструменты: https://playwright.dev/docs/getting-started-mcp
-Почтовые уведомления SMTP: https://mail.yandex.ru/
 Библиотека для крутых анимаций: https://gsap.com/
-Библиотека для плавного скроллинга: https://github.com/darkroomengineering/lenis/blob/main/README.md
+Почтовые уведомления SMTP: https://mail.yandex.ru/
 Документация Motion: https://motion.dev/docs/vue
+MCP инструменты: https://playwright.dev/docs/getting-started-mcp
+
 https://nxui.geoql.in/docs
 https://inspira-ui.com/docs/en
 https://vue-bits.dev/

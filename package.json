@@ -21,6 +21,8 @@
     "@tailwindcss/vite": "^4.3.5",
     "@vite-pwa/nuxt": "^2.0.5",
     "@vueuse/core": "^15.1.0",
+    "gsap": "^3.15.1",
+    "motion-v": "^2.14.0",
     "nuxt": "^4.7.1",
     "nuxt-ai-ready": "^3.7.0",
     "pinia": "^4.1.0",

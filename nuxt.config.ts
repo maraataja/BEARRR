@@ -24,6 +24,7 @@ export default defineNuxtConfig({
     "@nuxtjs/storybook",
     "@oro.ad/nuxt-claude-devtools",
     "@vite-pwa/nuxt",
+    "motion-v/nuxt",
   ],
   css: ["~/assets/css/main.css"],
   vite: {
